@@ -11,4 +11,5 @@ Indice:
   3. [Histora n°3](https://github.com/Fcoegg/Ingenieria-de-Software---INF225/wiki/Historia-de-Usuario-N°3)
 
 * [Riesgos Identificados](https://github.com/Fcoegg/Ingenieria-de-Software---INF225/wiki/Riesgos-Identifiados)
+* [Requisitos Funcionales](https://github.com/Fcoegg/Ingenieria-de-Software---INF225/wiki/Requisitos-Funcionales)
 
