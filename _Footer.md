@@ -6,6 +6,6 @@ WIKI
 
 * Historias de Usuario:
 
-* * [Histora n°1](google.com)
-* * [Histora n°2](google.com)
-* * [Histora n°3](google.com)
+* 1. [Histora n°1](google.com)
+* 2. [Histora n°2](google.com)
+* 3. [Histora n°3](google.com)
