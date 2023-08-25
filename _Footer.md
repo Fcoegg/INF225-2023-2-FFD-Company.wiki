@@ -1,4 +1,4 @@
-WIKI
+Indice:
 
 * [Diagrama de Contexto](google.com)
 
