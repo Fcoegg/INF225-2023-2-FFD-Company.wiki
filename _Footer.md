@@ -1,6 +1,6 @@
 Indice:
 
-* [Diagrama de Contexto](google.com)
+* [Diagrama de Contexto](https://github.com/Fcoegg/Ingenieria-de-Software---INF225/wiki/Diagrama-de-Contexto)
 
 * [Modelo de dominio](google.com)
 
