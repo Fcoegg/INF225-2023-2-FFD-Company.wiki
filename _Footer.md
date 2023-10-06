@@ -11,7 +11,7 @@ Indice:
   1. [Histora n°1](https://github.com/Fcoegg/Ingenieria-de-Software---INF225/wiki/Historia-de-Usuario-N°1)
   2. [Histora n°2](https://github.com/Fcoegg/Ingenieria-de-Software---INF225/wiki/Historia-de-Usuario-N°2)
   3. [Histora n°3](https://github.com/Fcoegg/Ingenieria-de-Software---INF225/wiki/Historia-de-Usuario-N°3)
-  4. [Histora n°4](https://github.com/Fcoegg/INF225-2023-2-FFD-Company/issues/5)
+  4. [Histora n°4](https://github.com/Fcoegg/Ingenieria-de-Software---INF225/wiki/Historia-de-Usuario-Nº4)
 
 * [Riesgos Identificados](https://github.com/Fcoegg/Ingenieria-de-Software---INF225/wiki/Riesgos-Identifiados)
 * [Requisitos Funcionales](https://github.com/Fcoegg/Ingenieria-de-Software---INF225/wiki/Requisitos-Funcionales)
