@@ -13,7 +13,7 @@ Indice:
      * Modelo de Datos Relacional
      * [Diagrama de Clases](https://github.com/Fcoegg/INF225-2023-2-FFD-Company/wiki/Diagrama-de-Clases)
      * [Diagrama de Secuencia](https://github.com/Fcoegg/INF225-2023-2-FFD-Company/wiki/Diagrama-de-Secuencia)
-     * [Recursos](https://github.com/Fcoegg/INF225-2023-2-FFD-Company/wiki/Recusos)
+     * [Recursos](https://github.com/Fcoegg/INF225-2023-2-FFD-Company/wiki/Recusos-Historia-de-Usuario-2)
   3. [Historia n°3](https://github.com/Fcoegg/Ingenieria-de-Software---INF225/wiki/Historia-de-Usuario-N°3)
      * Modelo de Datos Relacional
      * [Diagrama de Clases](https://github.com/Fcoegg/INF225-2023-2-FFD-Company/wiki/Diagrama-de-Clases)
