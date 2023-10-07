@@ -1,3 +1,5 @@
+
+***
 * Recurso: Información de Infracción
 * * Servicio: Obtener información de la infracción
 * * Verbo HTTP: GET
@@ -15,9 +17,9 @@
 * Recurso: Actualización de Datos de Infracciones
 * * Servicio: Actualizar datos de las Infracciones
 * * Verbo HTTP: PUT
-* * Códigos de respuesta posibles:
-* * 200 OK (cuando se acepta la actualización de datos de la infracción)
-* * 400 Bad Request (cuando se rechaza la actualización debido a datos inválidos)
+> * Códigos de respuesta posibles:
+> * 200 OK (cuando se acepta la actualización de datos de la infracción)
+> * 400 Bad Request (cuando se rechaza la actualización debido a datos inválidos)
 
 * Recurso: Portal de Pagos
 * * Servicio: Realizar pago
@@ -32,3 +34,7 @@
 * * Códigos de respuesta posibles:
 * * 200 OK (cuando el pago se ha confirmado como exitoso)
 * * 401 Unauthorized (cuando el pago no se ha confirmado como exitoso)
+***
+
+***
+> 
