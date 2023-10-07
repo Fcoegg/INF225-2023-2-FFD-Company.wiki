@@ -1,30 +1,41 @@
 1. Recurso: Registro de Infracciones
- * Servicio: Consultar infracciones
- * Verbo HTTP: GET
- * Descripción: Este servicio permite a los usuarios del equipo financiero consultar el registro de infracciones y acceder a la información relacionada con cada infracción.
+* Servicio: Consultar infracciones
+* Verbo HTTP: GET
+* Códigos de respuesta posibles:
+* 200 OK (cuando se encuentra y se devuelve la información de infracciones)
+* 404 Not Found (cuando no se encuentra información de infracciones)
 
 2. Recurso: Cálculo de Montos de Multas
- * Servicio: Calcular monto de multa
- * Verbo HTTP: POST (ya que se están realizando cálculos)
- * Descripción: Este servicio recibe los detalles de una infracción y realiza cálculos para determinar el monto de la multa asociada a esa infracción.
+* Servicio: Calcular monto de multa
+* Verbo HTTP: POST
+* Códigos de respuesta posibles:
+* 201 Created (cuando se crea con éxito un nuevo registro de multa con el monto calculado)
+* 400 Bad Request (cuando la solicitud de cálculo es incorrecta o malformada)
 
 3. Recurso: Estimación de Ingresos
- * Servicio: Estimar ingresos
- * Verbo HTTP: GET
- * Descripción: Este servicio proporciona estimaciones de ingresos esperados en función de los datos de infracciones y los lapsos de tiempo que se ingresan como parámetros.
+* Servicio: Estimar ingresos
+* Verbo HTTP: GET
+* Códigos de respuesta posibles:
+* 200 OK (cuando se generan con éxito estimaciones de ingresos)
+* 400 Bad Request (cuando la solicitud de estimación es incorrecta o malformada)
 
 4. Recurso: Datos de Ingresos Obtenidos
- * Servicio: Consultar ingresos obtenidos
- * Verbo HTTP: GET
- * Descripción: Este servicio permite a los usuarios obtener datos sobre los ingresos reales obtenidos en lapsos de tiempo específicos.
+* Servicio: Consultar ingresos obtenidos
+* Verbo HTTP: GET
+* Códigos de respuesta posibles:
+* 200 OK (cuando se encuentra y se devuelve la información de ingresos obtenidos)
+* 404 Not Found (cuando no se encuentra información de ingresos obtenidos)
 
 5. Recurso: Gráficos de Visualización
- * Servicio: Generar gráficos
- * Verbo HTTP: POST (si deseas generar gráficos basados en datos específicos)
- * Descripción: Este servicio toma los datos de estimación de ingresos esperados y los ingresos obtenidos y genera gráficos o visualizaciones para que los miembros del equipo financiero puedan analizar la información de manera más efectiva.
+* Servicio: Generar gráficos
+* Verbo HTTP: POST
+* Códigos de respuesta posibles:
+* 201 Created (cuando se crea con éxito un nuevo gráfico)
+* 400 Bad Request (cuando la solicitud para generar el gráfico es incorrecta o malformada)
 
 6. Recurso: Tiempo Estimado
-
- * Servicio: Calcular tiempo estimado
- * Verbo HTTP: POST (si se requiere calcular el tiempo estimado)
- * Descripción: Este servicio calcula el tiempo estimado necesario para obtener ingresos basados en los datos ingresados y las estimaciones de ingresos.
+* Servicio: Calcular tiempo estimado
+* Verbo HTTP: POST
+* Códigos de respuesta posibles:
+* 200 OK (cuando se calcula con éxito el tiempo estimado)
+* 400 Bad Request (cuando la solicitud para el cálculo del tiempo es incorrecta o malformada)
