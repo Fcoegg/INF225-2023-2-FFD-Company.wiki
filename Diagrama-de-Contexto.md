@@ -1,2 +1,1 @@
-
-![diagrama real](https://github.com/Fcoegg/Ingenieria-de-Software---INF225/assets/119830289/ffa9b7f7-371c-4358-aef0-8f4c7547df12)
+![contexto](https://github.com/Fcoegg/INF225-2023-2-FFD-Company/assets/119830289/333683ed-7284-49a8-a88b-e59a5bdd8997)
