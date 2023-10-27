@@ -1,1 +1,1 @@
-![diagrama](https://github.com/Fcoegg/Ingenieria-de-Software---INF225/assets/119830289/b8f66edd-38a6-48e5-a434-60be7caabaf2)
+![dominio](https://github.com/Fcoegg/INF225-2023-2-FFD-Company/assets/119830289/76b8cb20-3c88-4f08-8ad6-50874524a2bd)
