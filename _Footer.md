@@ -9,6 +9,10 @@ Indice:
 * Historias de Usuario:
 
   1. [Historia n°1](https://github.com/Fcoegg/Ingenieria-de-Software---INF225/wiki/Historia-de-Usuario-N°1)
+     * [Modelo de Datos Relacional](https://github.com/Fcoegg/INF225-2023-2-FFD-Company/wiki/Modelo-de-Datos-Relacional-Historia-de-Usuario-1)
+     * [Diagrama de Clases](https://github.com/Fcoegg/INF225-2023-2-FFD-Company/wiki/Diagrama-de-Clases-Historia-de-Usuario-1)
+     * [Diagrama de Secuencia](https://github.com/Fcoegg/INF225-2023-2-FFD-Company/wiki/Diagrama-de-Secuencia-Historia-de-Usuario-1)
+     * [Recursos](https://github.com/Fcoegg/INF225-2023-2-FFD-Company/wiki/Recusos-Historia-de-Usuario-1)
   2. [Historia n°2](https://github.com/Fcoegg/Ingenieria-de-Software---INF225/wiki/Historia-de-Usuario-N°2)
      * [Modelo de Datos Relacional](https://github.com/Fcoegg/INF225-2023-2-FFD-Company/wiki/Modelo-de-Datos-Relacional)
      * [Diagrama de Clases](https://github.com/Fcoegg/INF225-2023-2-FFD-Company/wiki/Diagrama-de-Clases)
@@ -20,6 +24,10 @@ Indice:
      * [Diagrama de Secuencia](https://github.com/Fcoegg/INF225-2023-2-FFD-Company/wiki/Diagrama-de-Secuencia-Historia-de-Usuario-3)
      * [Recursos](https://github.com/Fcoegg/INF225-2023-2-FFD-Company/wiki/Recusos-Historia-de-Usuario-3)
   4. [Historia n°4](https://github.com/Fcoegg/Ingenieria-de-Software---INF225/wiki/Historia-de-Usuario-Nº4)
+     * [Modelo de Datos Relacional](https://github.com/Fcoegg/INF225-2023-2-FFD-Company/wiki/Modelo-de-Datos-Relacional-Historia-de-Usuario-4)
+     * [Diagrama de Clases](https://github.com/Fcoegg/INF225-2023-2-FFD-Company/wiki/Diagrama-de-Clases-Historia-de-Usuario-4)
+     * [Diagrama de Secuencia](https://github.com/Fcoegg/INF225-2023-2-FFD-Company/wiki/Diagrama-de-Secuencia-Historia-de-Usuario-4)
+     * [Recursos](https://github.com/Fcoegg/INF225-2023-2-FFD-Company/wiki/Recusos-Historia-de-Usuario-4)
   5. [Historia n°5](https://github.com/Fcoegg/INF225-2023-2-FFD-Company/wiki/Historia-de-Usuario-N°5)
      * [Modelo de Datos Relacional](https://github.com/Fcoegg/INF225-2023-2-FFD-Company/wiki/Modelo-de-Datos-Relacional-Historia-de-Usuario-5)
      * [Diagrama de Clases](https://github.com/Fcoegg/INF225-2023-2-FFD-Company/wiki/Diagrama-de-Clases-Historia-de-Usuario-5)
