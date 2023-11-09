@@ -8,6 +8,10 @@ Indice:
 
 * [Actores Principales](http://github.com/Fcoegg/Ingenieria-de-Software---INF255/Wiki/Actores-Principales)
 
+* [Riesgos Identificados](https://github.com/Fcoegg/Ingenieria-de-Software---INF225/wiki/Riesgos-Identifiados)
+
+* [Requisitos Funcionales](https://github.com/Fcoegg/Ingenieria-de-Software---INF225/wiki/Requisitos-Funcionales)
+
 * Historias de Usuario:
 
   1. [Historia n°1](https://github.com/Fcoegg/Ingenieria-de-Software---INF225/wiki/Historia-de-Usuario-N°1)
@@ -45,7 +49,4 @@ Indice:
      * [Diagrama de Clases](https://github.com/Fcoegg/INF225-2023-2-FFD-Company/wiki/Diagrama-de-Clases-Historia-de-Usuario-7)
      * [Diagrama de Secuencia](https://github.com/Fcoegg/INF225-2023-2-FFD-Company/wiki/Diagrama-de-Secuencia-Historia-de-Usuario-7)
      * [Recursos](https://github.com/Fcoegg/INF225-2023-2-FFD-Company/wiki/Recusos-Historia-de-Usuario-7)
-
-* [Riesgos Identificados](https://github.com/Fcoegg/Ingenieria-de-Software---INF225/wiki/Riesgos-Identifiados)
-* [Requisitos Funcionales](https://github.com/Fcoegg/Ingenieria-de-Software---INF225/wiki/Requisitos-Funcionales)
 
