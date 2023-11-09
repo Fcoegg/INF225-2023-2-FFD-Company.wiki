@@ -6,6 +6,8 @@ Indice:
 
 * [Modelo de dominio](https://github.com/Fcoegg/Ingenieria-de-Software---INF225/wiki/Modelo-de-Dominio)
 
+* [Actores Principales](http://github.com/Fcoegg/Ingenieria-de-Software---INF255/Wiki/Actores-Principales)
+
 * Historias de Usuario:
 
   1. [Historia n°1](https://github.com/Fcoegg/Ingenieria-de-Software---INF225/wiki/Historia-de-Usuario-N°1)
