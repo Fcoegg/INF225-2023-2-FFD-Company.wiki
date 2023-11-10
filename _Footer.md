@@ -6,7 +6,7 @@ Indice:
 
 * [Modelo de dominio](https://github.com/Fcoegg/Ingenieria-de-Software---INF225/wiki/Modelo-de-Dominio)
 
-* [Actores Principales](http://github.com/Fcoegg/Ingenieria-de-Software---INF255/Wiki/Actores-Principales)
+* [Actores Principales](https://github.com/Fcoegg/INF225-2023-2-FFD-Company/wiki/Actores-Principales)
 
 * [Riesgos Identificados](https://github.com/Fcoegg/Ingenieria-de-Software---INF225/wiki/Riesgos-Identifiados)
 
