@@ -44,7 +44,7 @@ Indice:
      * [Diagrama de Clases](https://github.com/Fcoegg/INF225-2023-2-FFD-Company/wiki/Diagrama-de-Clases-Historia-de-Usuario-6)
      * [Diagrama de Secuencia](https://github.com/Fcoegg/INF225-2023-2-FFD-Company/wiki/Diagrama-de-Secuencia-Historia-de-Usuario-6)
      * [Recursos](https://github.com/Fcoegg/INF225-2023-2-FFD-Company/wiki/Recusos-Historia-de-Usuario-6)
-  7. [Historia n°7](https://github.com/Fcoegg/INF225-2023-2-FFD-Company/wiki/Historia-de-Usuario-N°7)
+  7. [Historia n°7](https://github.com/Fcoegg/INF225-2023-2-FFD-Company/wiki/Historia-de-Usuario-Nº7)
      * [Modelo de Datos Relacional](https://github.com/Fcoegg/INF225-2023-2-FFD-Company/wiki/Modelo-de-Datos-Relacional-Historia-de-Usuario-7)
      * [Diagrama de Clases](https://github.com/Fcoegg/INF225-2023-2-FFD-Company/wiki/Diagrama-de-Clases-Historia-de-Usuario-7)
      * [Diagrama de Secuencia](https://github.com/Fcoegg/INF225-2023-2-FFD-Company/wiki/Diagrama-de-Secuencia-Historia-de-Usuario-7)
